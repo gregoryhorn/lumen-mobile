@@ -1,0 +1,7 @@
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false" />
+    <!-- Exact playback edge hosts only. MediaRedirects also validates scheme, origin, route and destination. -->
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">ip1-st106-llkjwehjhwhw.me</domain>
+    </domain-config>
+</network-security-config>

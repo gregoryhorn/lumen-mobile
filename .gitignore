@@ -1,0 +1,7 @@
+.gradle/
+.framework/
+**/build/
+local.properties
+.kotlin/
+.100x/
+/verify/

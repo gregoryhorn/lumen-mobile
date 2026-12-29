@@ -19,3 +19,9 @@ Lumen is an IPTV player. Bring your own compatible IPTV service; channels and su
 ## License
 
 [PolyForm Noncommercial 1.0.0](https://github.com/gregoryhorn/lumen-mobile/blob/main/LICENSE.md). The software license does not grant rights to third-party artwork, channel logos or provider content.
+
+## Development
+
+[Build from source](docs/build-from-source.md) · [Changelog](CHANGELOG.md) · [Report an issue](https://github.com/gregoryhorn/lumen-mobile/issues) · [Artwork notices](docs/channel-art.md)
+
+The Mobile and TV repositories share one Android codebase. Use the build target for your device.
