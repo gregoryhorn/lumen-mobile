@@ -15,4 +15,4 @@ Include the app version or commit, Android version and device model, the steps t
 
 ## Code, catalogue and artwork
 
-Contribute only work you can share under the applicable project terms. Identify third-party code or media and its license in the pull request. Poster art, station marks, and metadata have separate terms; a code license does not grant rights to them. Use synthetic samples in tests. Do not add generated APKs, private catalogue exports, or large media files to Git.
+Contribute only work you can share under the [PolyForm Noncommercial License 1.0.0](LICENSE.md). By submitting an original contribution for inclusion, you offer it under that license. Preserve required notices. Identify third-party code or media and its license in the pull request. Poster art, station marks, and metadata have separate terms; a code license does not grant rights to them. Use synthetic samples in tests. Do not add generated APKs, private catalogue exports, or large media files to Git.
